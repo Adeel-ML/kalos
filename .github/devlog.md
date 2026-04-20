@@ -61,3 +61,4 @@
 2024-12-27T14:37:33 Wire up new endpoint
 2026-01-07T16:21:13 Harden input sanitization
 2026-02-26T12:32:05 Harden input sanitization
+2026-04-20T14:43:17 Improve error handling
